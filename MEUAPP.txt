@@ -1,0 +1,11 @@
+front 2025 
+git init
+MEUAPP.txt
+git add .
+git status
+git commit  -m ""
+git commit  -m "meu projeto 2025"
+git config --global user.email "lizandralourenco14@gmail.com"
+git config --global user.name "Lizandra"
+git commit -m "Projeto Softex"
+git log
